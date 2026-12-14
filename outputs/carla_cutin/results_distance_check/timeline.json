@@ -1,0 +1,7902 @@
+[
+  {
+    "case": "near_cut_in",
+    "source_frame": 0,
+    "image_file": "cutin_25m\\rgb\\000000.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.05440349151287,
+        "y_m": 3.457842386401133,
+        "bbox": [
+          381.0,
+          241.0,
+          509.66668701171875,
+          328.66668701171875
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 1,
+    "image_file": "cutin_25m\\rgb\\000001.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.02433623438654,
+        "y_m": 3.46619827375496,
+        "bbox": [
+          380.5024719238281,
+          240.74818420410156,
+          508.72161865234375,
+          328.7888488769531
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 2,
+    "image_file": "cutin_25m\\rgb\\000002.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.004563912866132,
+        "y_m": 3.4572555674102676,
+        "bbox": [
+          380.8487548828125,
+          240.7164764404297,
+          509.0537109375,
+          328.8693542480469
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 3,
+    "image_file": "cutin_25m\\rgb\\000003.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.991690175692263,
+        "y_m": 3.456812643557991,
+        "bbox": [
+          380.5556945800781,
+          240.80337524414062,
+          509.1817321777344,
+          328.9218444824219
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 4,
+    "image_file": "cutin_25m\\rgb\\000004.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.000138836599064,
+        "y_m": 3.461694320116565,
+        "bbox": [
+          380.5138244628906,
+          240.77464294433594,
+          508.8138122558594,
+          328.88739013671875
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 5,
+    "image_file": "cutin_25m\\rgb\\000005.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.00002,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.0316525203992,
+        "y_m": 3.484422569391558,
+        "bbox": [
+          378.3911437988281,
+          240.69729614257812,
+          508.9012145996094,
+          328.75909423828125
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 6,
+    "image_file": "cutin_25m\\rgb\\000006.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500064,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.100219655206814,
+        "y_m": 3.4845249947814088,
+        "bbox": [
+          379.74896240234375,
+          240.91351318359375,
+          508.6795654296875,
+          328.48114013671875
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 7,
+    "image_file": "cutin_25m\\rgb\\000007.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500064,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.12492000361011,
+        "y_m": 3.475375952729938,
+        "bbox": [
+          380.7660827636719,
+          240.98880004882812,
+          509.1012878417969,
+          328.38140869140625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 8,
+    "image_file": "cutin_25m\\rgb\\000008.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.097599994565364,
+        "y_m": 3.47498773939357,
+        "bbox": [
+          380.6683044433594,
+          241.15695190429688,
+          508.7883605957031,
+          328.4917297363281
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 9,
+    "image_file": "cutin_25m\\rgb\\000009.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.00002,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.022768518410633,
+        "y_m": 3.4562340992671214,
+        "bbox": [
+          380.9325866699219,
+          241.4971466064453,
+          509.38873291015625,
+          328.79522705078125
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 10,
+    "image_file": "cutin_25m\\rgb\\000010.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.012827043139563,
+        "y_m": 3.456976568625924,
+        "bbox": [
+          380.6850280761719,
+          241.0224151611328,
+          509.3868103027344,
+          328.835693359375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 11,
+    "image_file": "cutin_25m\\rgb\\000011.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.986208177774557,
+        "y_m": 3.453824049489518,
+        "bbox": [
+          380.6439514160156,
+          240.54696655273438,
+          509.3393249511719,
+          328.9442138671875
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 12,
+    "image_file": "cutin_25m\\rgb\\000012.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.983329850852666,
+        "y_m": 3.449690068721079,
+        "bbox": [
+          380.86260986328125,
+          240.80067443847656,
+          509.5394592285156,
+          328.9559631347656
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 13,
+    "image_file": "cutin_25m\\rgb\\000013.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.00002,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.96444023498497,
+        "y_m": 3.453574754200892,
+        "bbox": [
+          380.2455139160156,
+          240.73048400878906,
+          509.4019775390625,
+          329.03314208984375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 14,
+    "image_file": "cutin_25m\\rgb\\000014.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.990440981116492,
+        "y_m": 3.467170780798793,
+        "bbox": [
+          379.17645263671875,
+          240.58692932128906,
+          509.3706359863281,
+          328.92694091796875
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 15,
+    "image_file": "cutin_25m\\rgb\\000015.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.00914799244342,
+        "y_m": 3.4622804795132054,
+        "bbox": [
+          380.2773132324219,
+          240.6787567138672,
+          509.1347961425781,
+          328.8506774902344
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 16,
+    "image_file": "cutin_25m\\rgb\\000016.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999974,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.019641215458957,
+        "y_m": 3.4553223544781844,
+        "bbox": [
+          380.78717041015625,
+          240.71359252929688,
+          509.5848388671875,
+          328.8079528808594
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 17,
+    "image_file": "cutin_25m\\rgb\\000017.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.00002,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.024036176786424,
+        "y_m": 3.453788470275351,
+        "bbox": [
+          380.6973876953125,
+          240.4878692626953,
+          509.9207763671875,
+          328.7900695800781
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 18,
+    "image_file": "cutin_25m\\rgb\\000018.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.90722652798366,
+        "y_m": 3.436244656326576,
+        "bbox": [
+          380.84393310546875,
+          240.64295959472656,
+          509.807373046875,
+          329.2676696777344
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 19,
+    "image_file": "cutin_25m\\rgb\\000019.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.00002,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.901412957685846,
+        "y_m": 3.4353398239452746,
+        "bbox": [
+          380.9588317871094,
+          240.85357666015625,
+          509.6977233886719,
+          329.29156494140625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 20,
+    "image_file": "cutin_25m\\rgb\\000020.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999974,
+    "truth_y_m": 3.500064,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.958456316204902,
+        "y_m": 3.4439592781062367,
+        "bbox": [
+          381.00299072265625,
+          240.5047607421875,
+          509.6314392089844,
+          329.0576171875
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 21,
+    "image_file": "cutin_25m\\rgb\\000021.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500064,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.97416131870345,
+        "y_m": 3.44643689761826,
+        "bbox": [
+          380.7696533203125,
+          240.79640197753906,
+          509.8468933105469,
+          328.993408203125
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 22,
+    "image_file": "cutin_25m\\rgb\\000022.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.993515586516306,
+        "y_m": 3.4640391145041516,
+        "bbox": [
+          379.3396301269531,
+          241.004150390625,
+          509.6125183105469,
+          328.9143981933594
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 23,
+    "image_file": "cutin_25m\\rgb\\000023.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.00002,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.028958093968235,
+        "y_m": 3.459795457366873,
+        "bbox": [
+          380.63763427734375,
+          240.8501434326172,
+          509.3853759765625,
+          328.7700500488281
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 24,
+    "image_file": "cutin_25m\\rgb\\000024.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.047869706965958,
+        "y_m": 3.459562807749934,
+        "bbox": [
+          380.6255798339844,
+          240.72003173828125,
+          509.7386779785156,
+          328.6932067871094
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 25,
+    "image_file": "cutin_25m\\rgb\\000025.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.067421774676966,
+        "y_m": 3.460518965145522,
+        "bbox": [
+          380.6824645996094,
+          240.64874267578125,
+          509.89935302734375,
+          328.6138916015625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 26,
+    "image_file": "cutin_25m\\rgb\\000026.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.9980354541674,
+        "y_m": 3.451578117799231,
+        "bbox": [
+          380.53472900390625,
+          240.40679931640625,
+          509.8995056152344,
+          328.8959655761719
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 27,
+    "image_file": "cutin_25m\\rgb\\000027.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.003949842737015,
+        "y_m": 3.4543757660256023,
+        "bbox": [
+          380.64599609375,
+          240.6898651123047,
+          509.5711669921875,
+          328.8718566894531
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 28,
+    "image_file": "cutin_25m\\rgb\\000028.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.9962467543447,
+        "y_m": 3.4502272194770933,
+        "bbox": [
+          380.6862487792969,
+          240.6396026611328,
+          509.8706359863281,
+          328.90325927734375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 29,
+    "image_file": "cutin_25m\\rgb\\000029.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.00002,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.00254209645458,
+        "y_m": 3.451309095783817,
+        "bbox": [
+          380.6437072753906,
+          240.8229522705078,
+          509.8960266113281,
+          328.8775939941406
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 30,
+    "image_file": "cutin_25m\\rgb\\000030.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000001,
+    "truth_y_m": 3.495029,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.037674066957937,
+        "y_m": 3.4495382051193397,
+        "bbox": [
+          380.5348815917969,
+          240.70156860351562,
+          510.78912353515625,
+          328.734619140625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 31,
+    "image_file": "cutin_25m\\rgb\\000031.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000024,
+    "truth_y_m": 3.480258,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.991735059421636,
+        "y_m": 3.4327015298036927,
+        "bbox": [
+          380.90692138671875,
+          240.87525939941406,
+          511.5533142089844,
+          328.9216613769531
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 32,
+    "image_file": "cutin_25m\\rgb\\000032.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.99998,
+    "truth_y_m": 3.455661,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.044998702075333,
+        "y_m": 3.4209434338138993,
+        "bbox": [
+          381.2948913574219,
+          241.17349243164062,
+          513.3716430664062,
+          328.7048645019531
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 33,
+    "image_file": "cutin_25m\\rgb\\000033.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999978,
+    "truth_y_m": 3.42142,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.03350670632566,
+        "y_m": 3.398747634942325,
+        "bbox": [
+          382.0134582519531,
+          241.02316284179688,
+          514.9651489257812,
+          328.7515563964844
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 34,
+    "image_file": "cutin_25m\\rgb\\000034.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000003,
+    "truth_y_m": 3.377749,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.01911633052576,
+        "y_m": 3.347930639789417,
+        "bbox": [
+          383.9014892578125,
+          240.9487762451172,
+          518.5717163085938,
+          328.8100891113281
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 35,
+    "image_file": "cutin_25m\\rgb\\000035.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000009,
+    "truth_y_m": 3.324831,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.957061504679718,
+        "y_m": 3.292860327424793,
+        "bbox": [
+          385.5305480957031,
+          240.70484924316406,
+          522.1644897460938,
+          329.0633239746094
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 36,
+    "image_file": "cutin_25m\\rgb\\000036.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999983,
+    "truth_y_m": 3.263063,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.976133402107752,
+        "y_m": 3.2315494958406905,
+        "bbox": [
+          389.2043762207031,
+          240.4311065673828,
+          525.7213134765625,
+          328.9853515625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 37,
+    "image_file": "cutin_25m\\rgb\\000037.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000001,
+    "truth_y_m": 3.192689,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.9960072839484,
+        "y_m": 3.171556875184873,
+        "bbox": [
+          392.3646545410156,
+          240.7428741455078,
+          529.6433715820312,
+          328.90423583984375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 38,
+    "image_file": "cutin_25m\\rgb\\000038.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000006,
+    "truth_y_m": 3.114167,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.009035616050042,
+        "y_m": 3.0959115065762486,
+        "bbox": [
+          396.5668640136719,
+          241.008544921875,
+          534.1744995117188,
+          328.85113525390625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 39,
+    "image_file": "cutin_25m\\rgb\\000039.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999983,
+    "truth_y_m": 3.027985,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.955085185846418,
+        "y_m": 3.008518976687421,
+        "bbox": [
+          401.54925537109375,
+          241.01416015625,
+          538.2658081054688,
+          329.0714111328125
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 40,
+    "image_file": "cutin_25m\\rgb\\000040.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999994,
+    "truth_y_m": 2.93457,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.878491431781303,
+        "y_m": 2.9152506649220364,
+        "bbox": [
+          405.9510192871094,
+          240.85272216796875,
+          543.3238525390625,
+          329.3858947753906
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 41,
+    "image_file": "cutin_25m\\rgb\\000041.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999997,
+    "truth_y_m": 2.83438,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.930271770575175,
+        "y_m": 2.818774200454363,
+        "bbox": [
+          411.1828308105469,
+          240.933837890625,
+          549.7478637695312,
+          329.1730651855469
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 42,
+    "image_file": "cutin_25m\\rgb\\000042.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000023,
+    "truth_y_m": 2.728147,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.930390832170808,
+        "y_m": 2.717069431507169,
+        "bbox": [
+          415.8918151855469,
+          240.34634399414062,
+          556.5528564453125,
+          329.1725769042969
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 43,
+    "image_file": "cutin_25m\\rgb\\000043.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999998,
+    "truth_y_m": 2.61633,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.890536098322634,
+        "y_m": 2.6131960052609977,
+        "bbox": [
+          422.47454833984375,
+          240.31283569335938,
+          561.220947265625,
+          329.3363037109375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 44,
+    "image_file": "cutin_25m\\rgb\\000044.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000001,
+    "truth_y_m": 2.49963,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.814357773022156,
+        "y_m": 2.481998117484787,
+        "bbox": [
+          429.8269958496094,
+          239.88290405273438,
+          567.8197021484375,
+          329.65081787109375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 45,
+    "image_file": "cutin_25m\\rgb\\000045.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 2.378719,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.796218628925313,
+        "y_m": 2.3733339675516514,
+        "bbox": [
+          434.2760925292969,
+          239.9266815185547,
+          575.5208129882812,
+          329.72601318359375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 46,
+    "image_file": "cutin_25m\\rgb\\000046.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000025,
+    "truth_y_m": 2.254206,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.003238460381816,
+        "y_m": 2.274423524127214,
+        "bbox": [
+          442.6513671875,
+          239.76095581054688,
+          580.7007446289062,
+          328.874755859375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 47,
+    "image_file": "cutin_25m\\rgb\\000047.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 2.126825,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.9337473816833,
+        "y_m": 2.1314011176189225,
+        "bbox": [
+          451.4627685546875,
+          239.86305236816406,
+          587.3106689453125,
+          329.1588134765625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 48,
+    "image_file": "cutin_25m\\rgb\\000048.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999992,
+    "truth_y_m": 1.99743,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.899379265394725,
+        "y_m": 2.0051334974493673,
+        "bbox": [
+          459.0766906738281,
+          239.71670532226562,
+          593.652099609375,
+          329.2999267578125
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 49,
+    "image_file": "cutin_25m\\rgb\\000049.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.00002,
+    "truth_y_m": 1.866539,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.0708480629045,
+        "y_m": 1.8942743252166618,
+        "bbox": [
+          466.6368103027344,
+          240.0520477294922,
+          600.2283935546875,
+          328.6000061035156
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 50,
+    "image_file": "cutin_25m\\rgb\\000050.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 1,
+    "abort": 0,
+    "truth_x_m": 25.000015,
+    "truth_y_m": 1.735007,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.8682947293787,
+        "y_m": 1.7486003236728522,
+        "bbox": [
+          474.1580505371094,
+          240.1602783203125,
+          607.3822021484375,
+          329.42791748046875
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 51,
+    "image_file": "cutin_25m\\rgb\\000051.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.99998,
+    "truth_y_m": 1.603567,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.908793644861287,
+        "y_m": 1.619980114074263,
+        "bbox": [
+          482.0925598144531,
+          240.1479949951172,
+          614.3656005859375,
+          329.26123046875
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 52,
+    "image_file": "cutin_25m\\rgb\\000052.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000024,
+    "truth_y_m": 1.472951,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.955629572320415,
+        "y_m": 1.4996726245570537,
+        "bbox": [
+          490.1468200683594,
+          240.22549438476562,
+          620.2833251953125,
+          329.0691833496094
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 53,
+    "image_file": "cutin_25m\\rgb\\000053.png",
+    "preview": 0,
+    "confirmation": 1,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [
+      1
+    ],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000013,
+    "truth_y_m": 1.343922,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.970636303108375,
+        "y_m": 1.3714770712279765,
+        "bbox": [
+          497.8329162597656,
+          239.83334350585938,
+          627.1921997070312,
+          329.0078125
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 54,
+    "image_file": "cutin_25m\\rgb\\000054.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.00001,
+    "truth_y_m": 1.217121,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.987135374447867,
+        "y_m": 1.24588825830753,
+        "bbox": [
+          505.5495300292969,
+          240.10997009277344,
+          633.7664184570312,
+          328.9404296875
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 55,
+    "image_file": "cutin_25m\\rgb\\000055.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000018,
+    "truth_y_m": 1.093402,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.93274999101667,
+        "y_m": 1.1157806098282808,
+        "bbox": [
+          513.420166015625,
+          240.2305450439453,
+          640.293212890625,
+          329.16290283203125
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 56,
+    "image_file": "cutin_25m\\rgb\\000056.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000009,
+    "truth_y_m": 0.973345,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.916610098798724,
+        "y_m": 1.005483963927721,
+        "bbox": [
+          520.7777709960938,
+          240.2486114501953,
+          645.34033203125,
+          329.2291259765625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 57,
+    "image_file": "cutin_25m\\rgb\\000057.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000016,
+    "truth_y_m": 0.857743,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.02032360110525,
+        "y_m": 0.8842195892985214,
+        "bbox": [
+          528.2535400390625,
+          240.255859375,
+          652.0432739257812,
+          328.80517578125
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 58,
+    "image_file": "cutin_25m\\rgb\\000058.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000011,
+    "truth_y_m": 0.747147,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.948412924208142,
+        "y_m": 0.7640590866413292,
+        "bbox": [
+          535.3971557617188,
+          240.48626708984375,
+          658.1829833984375,
+          329.0987243652344
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 59,
+    "image_file": "cutin_25m\\rgb\\000059.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999996,
+    "truth_y_m": 0.642196,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.970046415126706,
+        "y_m": 0.6633527624727642,
+        "bbox": [
+          541.269775390625,
+          240.34532165527344,
+          663.7704467773438,
+          329.0102233886719
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 60,
+    "image_file": "cutin_25m\\rgb\\000060.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 0.543532,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.934432206816005,
+        "y_m": 0.5804411029582377,
+        "bbox": [
+          548.0751342773438,
+          240.5162811279297,
+          666.2339477539062,
+          329.156005859375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 61,
+    "image_file": "cutin_25m\\rgb\\000061.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000006,
+    "truth_y_m": 0.451735,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.986761495961275,
+        "y_m": 0.4871965096088368,
+        "bbox": [
+          553.0410766601562,
+          240.3344268798828,
+          671.9444580078125,
+          328.94195556640625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 62,
+    "image_file": "cutin_25m\\rgb\\000062.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 0.367201,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.06919880129143,
+        "y_m": 0.4271477191849418,
+        "bbox": [
+          556.2000122070312,
+          240.2828369140625,
+          675.7359619140625,
+          328.606689453125
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 63,
+    "image_file": "cutin_25m\\rgb\\000063.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.0,
+    "truth_y_m": 0.29054,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.065750410910297,
+        "y_m": 0.33559754648037515,
+        "bbox": [
+          561.68505859375,
+          240.2210235595703,
+          680.546875,
+          328.62066650390625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 64,
+    "image_file": "cutin_25m\\rgb\\000064.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999995,
+    "truth_y_m": 0.222089,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.06393627242201,
+        "y_m": 0.26716516074607155,
+        "bbox": [
+          564.7562255859375,
+          240.44296264648438,
+          685.1747436523438,
+          328.6280212402344
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 65,
+    "image_file": "cutin_25m\\rgb\\000065.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000022,
+    "truth_y_m": 0.162304,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.1234068604358,
+        "y_m": 0.21555954751884762,
+        "bbox": [
+          566.9695434570312,
+          240.5281524658203,
+          688.8309936523438,
+          328.38751220703125
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 66,
+    "image_file": "cutin_25m\\rgb\\000066.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000021,
+    "truth_y_m": 0.111522,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.996538615529136,
+        "y_m": 0.15186976246062828,
+        "bbox": [
+          566.4822998046875,
+          240.5342559814453,
+          696.3756713867188,
+          328.9020690917969
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 67,
+    "image_file": "cutin_25m\\rgb\\000067.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000023,
+    "truth_y_m": 0.069957,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.864994011838814,
+        "y_m": 0.13489222850284724,
+        "bbox": [
+          555.4873046875,
+          240.6458282470703,
+          709.2007446289062,
+          329.4415283203125
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 68,
+    "image_file": "cutin_25m\\rgb\\000068.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000028,
+    "truth_y_m": 0.037853,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.843237210207057,
+        "y_m": 0.08397921227506795,
+        "bbox": [
+          558.5056762695312,
+          240.38731384277344,
+          711.9526977539062,
+          329.5313415527344
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 69,
+    "image_file": "cutin_25m\\rgb\\000069.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000038,
+    "truth_y_m": 0.015483,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.990336264289226,
+        "y_m": 0.07737081682556678,
+        "bbox": [
+          563.7792358398438,
+          240.2942657470703,
+          707.4853515625,
+          328.9273681640625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 70,
+    "image_file": "cutin_25m\\rgb\\000070.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999993,
+    "truth_y_m": 0.002971,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.09409041540336,
+        "y_m": 0.05179342862032232,
+        "bbox": [
+          574.5484008789062,
+          240.70506286621094,
+          699.6298217773438,
+          328.50592041015625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 71,
+    "image_file": "cutin_25m\\rgb\\000071.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000013,
+    "truth_y_m": 4.1e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.069033134875003,
+        "y_m": 0.0011374527562765272,
+        "bbox": [
+          582.5669555664062,
+          240.42962646484375,
+          697.3050537109375,
+          328.60736083984375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 72,
+    "image_file": "cutin_25m\\rgb\\000072.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000012,
+    "truth_y_m": -2e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.04756904516897,
+        "y_m": -0.020764831555992652,
+        "bbox": [
+          585.542236328125,
+          240.34854125976562,
+          696.7964477539062,
+          328.6944274902344
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 73,
+    "image_file": "cutin_25m\\rgb\\000073.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000012,
+    "truth_y_m": 1.1e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.041114196344797,
+        "y_m": -0.03348913985873031,
+        "bbox": [
+          586.8308715820312,
+          240.2984161376953,
+          696.9419555664062,
+          328.72064208984375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 74,
+    "image_file": "cutin_25m\\rgb\\000074.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000013,
+    "truth_y_m": 4.1e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.033874575719945,
+        "y_m": -0.02806976955351849,
+        "bbox": [
+          586.6851196289062,
+          240.28872680664062,
+          696.4781494140625,
+          328.75006103515625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 75,
+    "image_file": "cutin_25m\\rgb\\000075.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999982,
+    "truth_y_m": -2e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.02747980057846,
+        "y_m": -0.023787834831892916,
+        "bbox": [
+          586.4607543945312,
+          240.28204345703125,
+          696.220703125,
+          328.77606201171875
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 76,
+    "image_file": "cutin_25m\\rgb\\000076.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000012,
+    "truth_y_m": 1.1e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.020428587047668,
+        "y_m": -0.024740918774508666,
+        "bbox": [
+          586.2574462890625,
+          240.28598022460938,
+          696.5322875976562,
+          328.80474853515625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 77,
+    "image_file": "cutin_25m\\rgb\\000077.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000012,
+    "truth_y_m": -2e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.011965247148357,
+        "y_m": -0.019604519536807922,
+        "bbox": [
+          585.6167602539062,
+          240.30059814453125,
+          696.5946044921875,
+          328.8392028808594
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 78,
+    "image_file": "cutin_25m\\rgb\\000078.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000012,
+    "truth_y_m": -2e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.005882026035536,
+        "y_m": -0.015970676949219473,
+        "bbox": [
+          585.7031860351562,
+          240.31024169921875,
+          696.0987548828125,
+          328.8639831542969
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 79,
+    "image_file": "cutin_25m\\rgb\\000079.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999951,
+    "truth_y_m": -2e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.001703519721328,
+        "y_m": -0.013660510737375276,
+        "bbox": [
+          585.6597290039062,
+          240.31446838378906,
+          695.8818359375,
+          328.8810119628906
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 80,
+    "image_file": "cutin_25m\\rgb\\000080.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999982,
+    "truth_y_m": 1.1e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.996396425835865,
+        "y_m": -0.011975713997360464,
+        "bbox": [
+          585.5764770507812,
+          240.3234100341797,
+          695.7752685546875,
+          328.90264892578125
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 81,
+    "image_file": "cutin_25m\\rgb\\000081.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000012,
+    "truth_y_m": 1.1e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.995094348106004,
+        "y_m": -0.010711413267678431,
+        "bbox": [
+          585.489501953125,
+          240.31753540039062,
+          695.7196044921875,
+          328.907958984375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 82,
+    "image_file": "cutin_25m\\rgb\\000082.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000012,
+    "truth_y_m": 1.1e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.987853254708067,
+        "y_m": -0.009021067945024256,
+        "bbox": [
+          585.372314453125,
+          240.55894470214844,
+          695.6463012695312,
+          328.9375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 83,
+    "image_file": "cutin_25m\\rgb\\000083.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000012,
+    "truth_y_m": 1.1e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.989909926902317,
+        "y_m": -0.007887169656044187,
+        "bbox": [
+          585.2884521484375,
+          240.62681579589844,
+          695.60205078125,
+          328.9291076660156
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 84,
+    "image_file": "cutin_25m\\rgb\\000084.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999952,
+    "truth_y_m": 4.1e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.984645569382614,
+        "y_m": 0.001115520783858374,
+        "bbox": [
+          584.7589721679688,
+          240.66543579101562,
+          695.1150512695312,
+          328.9505920410156
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 85,
+    "image_file": "cutin_25m\\rgb\\000085.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000012,
+    "truth_y_m": -2e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.98206660159758,
+        "y_m": 0.004633979678273437,
+        "bbox": [
+          584.5413208007812,
+          240.68045043945312,
+          694.935302734375,
+          328.96112060546875
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 86,
+    "image_file": "cutin_25m\\rgb\\000086.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000012,
+    "truth_y_m": 1.1e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.034760512758577,
+        "y_m": 0.006393890781423876,
+        "bbox": [
+          584.4254150390625,
+          240.6813201904297,
+          694.8540649414062,
+          328.7464599609375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 87,
+    "image_file": "cutin_25m\\rgb\\000087.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999982,
+    "truth_y_m": 4.1e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.995910000502477,
+        "y_m": 0.007440393416629265,
+        "bbox": [
+          584.3513793945312,
+          240.69110107421875,
+          694.8087768554688,
+          328.9046325683594
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 88,
+    "image_file": "cutin_25m\\rgb\\000088.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999982,
+    "truth_y_m": -2e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.981670462831286,
+        "y_m": 0.008014622313321281,
+        "bbox": [
+          584.3049926757812,
+          240.6947479248047,
+          694.789794921875,
+          328.9627380371094
+        ]
+      }
+    ]
+  },
+  {
+    "case": "near_cut_in",
+    "source_frame": 89,
+    "image_file": "cutin_25m\\rgb\\000089.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999951,
+    "truth_y_m": -2e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.977933966260093,
+        "y_m": 0.008626591432932925,
+        "bbox": [
+          584.257568359375,
+          240.6881561279297,
+          694.7679443359375,
+          328.9779968261719
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 0,
+    "image_file": "retreat_25m\\rgb\\000000.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.97254804380063,
+        "y_m": 3.4457548738990114,
+        "bbox": [
+          381.3333435058594,
+          241.0,
+          509.3333435058594,
+          329.0
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 1,
+    "image_file": "retreat_25m\\rgb\\000001.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.94279478624531,
+        "y_m": 3.443786277441169,
+        "bbox": [
+          381.1310729980469,
+          240.45803833007812,
+          509.2612609863281,
+          329.1217346191406
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 2,
+    "image_file": "retreat_25m\\rgb\\000002.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.93650925969126,
+        "y_m": 3.4442532867002877,
+        "bbox": [
+          381.0273132324219,
+          240.60679626464844,
+          509.2070617675781,
+          329.1474914550781
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 3,
+    "image_file": "retreat_25m\\rgb\\000003.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.927206353645584,
+        "y_m": 3.442128072541822,
+        "bbox": [
+          380.55609130859375,
+          240.7025909423828,
+          509.76318359375,
+          329.1856384277344
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 4,
+    "image_file": "retreat_25m\\rgb\\000004.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.951252827961653,
+        "y_m": 3.4492066216575186,
+        "bbox": [
+          380.48602294921875,
+          240.44093322753906,
+          509.4346618652344,
+          329.08709716796875
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 5,
+    "image_file": "retreat_25m\\rgb\\000005.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.00002,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.01386877703789,
+        "y_m": 3.471781243632656,
+        "bbox": [
+          379.06787109375,
+          240.6054229736328,
+          509.3515319824219,
+          328.8314514160156
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 6,
+    "image_file": "retreat_25m\\rgb\\000006.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500064,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.078592906220436,
+        "y_m": 3.4772519147776033,
+        "bbox": [
+          379.98736572265625,
+          240.94680786132812,
+          508.89794921875,
+          328.5686340332031
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 7,
+    "image_file": "retreat_25m\\rgb\\000007.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500064,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.99264025145446,
+        "y_m": 3.454956382274165,
+        "bbox": [
+          380.7939453125,
+          241.04393005371094,
+          509.1689147949219,
+          328.91796875
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 8,
+    "image_file": "retreat_25m\\rgb\\000008.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.944009087943176,
+        "y_m": 3.4443328651276945,
+        "bbox": [
+          380.88360595703125,
+          241.17337036132812,
+          509.4671936035156,
+          329.11676025390625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 9,
+    "image_file": "retreat_25m\\rgb\\000009.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.00002,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.969867214558313,
+        "y_m": 3.445841598752421,
+        "bbox": [
+          381.2206115722656,
+          241.05821228027344,
+          509.39154052734375,
+          329.0109558105469
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 10,
+    "image_file": "retreat_25m\\rgb\\000010.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.938936679629567,
+        "y_m": 3.4418093788576143,
+        "bbox": [
+          381.2054748535156,
+          240.86810302734375,
+          509.3460388183594,
+          329.1375427246094
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 11,
+    "image_file": "retreat_25m\\rgb\\000011.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.963179029156485,
+        "y_m": 3.4494670440297686,
+        "bbox": [
+          380.79583740234375,
+          240.48416137695312,
+          509.29486083984375,
+          329.0382995605469
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 12,
+    "image_file": "retreat_25m\\rgb\\000012.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.938266482476465,
+        "y_m": 3.447747255573093,
+        "bbox": [
+          380.65106201171875,
+          240.52828979492188,
+          509.21734619140625,
+          329.1402893066406
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 13,
+    "image_file": "retreat_25m\\rgb\\000013.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.00002,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.96356707796216,
+        "y_m": 3.4548451002024816,
+        "bbox": [
+          380.2093505859375,
+          240.39703369140625,
+          509.2799377441406,
+          329.0367126464844
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 14,
+    "image_file": "retreat_25m\\rgb\\000014.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.986634380003405,
+        "y_m": 3.4672336779434625,
+        "bbox": [
+          379.1428527832031,
+          240.48753356933594,
+          509.33331298828125,
+          328.9424743652344
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 15,
+    "image_file": "retreat_25m\\rgb\\000015.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.001314200985192,
+        "y_m": 3.4575148988351834,
+        "bbox": [
+          380.5045166015625,
+          240.71585083007812,
+          509.3144226074219,
+          328.8825988769531
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 16,
+    "image_file": "retreat_25m\\rgb\\000016.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999974,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.010189398432257,
+        "y_m": 3.4527290104766206,
+        "bbox": [
+          380.8466796875,
+          240.7490234375,
+          509.6603088378906,
+          328.846435546875
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 17,
+    "image_file": "retreat_25m\\rgb\\000017.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.00002,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.048365815816226,
+        "y_m": 3.457830378448128,
+        "bbox": [
+          380.70611572265625,
+          240.45286560058594,
+          509.86151123046875,
+          328.6911926269531
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 18,
+    "image_file": "retreat_25m\\rgb\\000018.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.955450593140597,
+        "y_m": 3.443871650359103,
+        "bbox": [
+          380.8854064941406,
+          240.54856872558594,
+          509.708740234375,
+          329.0699157714844
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 19,
+    "image_file": "retreat_25m\\rgb\\000019.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.00002,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.9009304802615,
+        "y_m": 3.4356258881301813,
+        "bbox": [
+          380.9286193847656,
+          240.64332580566406,
+          509.68743896484375,
+          329.2935485839844
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 20,
+    "image_file": "retreat_25m\\rgb\\000020.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999974,
+    "truth_y_m": 3.500064,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.925116083037658,
+        "y_m": 3.4397404079204033,
+        "bbox": [
+          380.6872863769531,
+          240.50677490234375,
+          509.8673400878906,
+          329.1942138671875
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 21,
+    "image_file": "retreat_25m\\rgb\\000021.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500064,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.954891300912454,
+        "y_m": 3.4439617733849612,
+        "bbox": [
+          380.6358337402344,
+          240.82284545898438,
+          509.93878173828125,
+          329.07220458984375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 22,
+    "image_file": "retreat_25m\\rgb\\000022.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.005178015272627,
+        "y_m": 3.4657572476246203,
+        "bbox": [
+          379.3301696777344,
+          240.98135375976562,
+          509.623291015625,
+          328.8668518066406
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 23,
+    "image_file": "retreat_25m\\rgb\\000023.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.00002,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.03283856497307,
+        "y_m": 3.459177409905357,
+        "bbox": [
+          380.70135498046875,
+          240.8540802001953,
+          509.45599365234375,
+          328.7542724609375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 24,
+    "image_file": "retreat_25m\\rgb\\000024.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.047719375102073,
+        "y_m": 3.460231004419556,
+        "bbox": [
+          380.5804748535156,
+          240.71743774414062,
+          509.7060241699219,
+          328.6938171386719
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 25,
+    "image_file": "retreat_25m\\rgb\\000025.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.06712813945082,
+        "y_m": 3.4607367484120317,
+        "bbox": [
+          380.6622009277344,
+          240.6529541015625,
+          509.8902282714844,
+          328.6150817871094
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 26,
+    "image_file": "retreat_25m\\rgb\\000026.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.017474342705846,
+        "y_m": 3.4512714651389733,
+        "bbox": [
+          380.75439453125,
+          240.42372131347656,
+          510.038330078125,
+          328.8167724609375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 27,
+    "image_file": "retreat_25m\\rgb\\000027.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.01719695201193,
+        "y_m": 3.4557077510250225,
+        "bbox": [
+          380.7004699707031,
+          240.6849822998047,
+          509.58734130859375,
+          328.8179016113281
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 28,
+    "image_file": "retreat_25m\\rgb\\000028.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.98680636074747,
+        "y_m": 3.4494938232682824,
+        "bbox": [
+          380.63214111328125,
+          240.66433715820312,
+          509.85009765625,
+          328.9417724609375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 29,
+    "image_file": "retreat_25m\\rgb\\000029.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.00002,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.97514731874293,
+        "y_m": 3.4475471265564543,
+        "bbox": [
+          380.5773620605469,
+          240.8839111328125,
+          509.9302062988281,
+          328.9893798828125
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 30,
+    "image_file": "retreat_25m\\rgb\\000030.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.00891574908826,
+        "y_m": 3.4530967603972873,
+        "bbox": [
+          380.93719482421875,
+          240.7716064453125,
+          509.507080078125,
+          328.85162353515625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 31,
+    "image_file": "retreat_25m\\rgb\\000031.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.00002,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.027329730479252,
+        "y_m": 3.456556030817861,
+        "bbox": [
+          380.8294677734375,
+          240.70254516601562,
+          509.53155517578125,
+          328.77667236328125
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 32,
+    "image_file": "retreat_25m\\rgb\\000032.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500064,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.024373742127953,
+        "y_m": 3.4559399817591068,
+        "bbox": [
+          381.01416015625,
+          241.14248657226562,
+          509.3670654296875,
+          328.7886962890625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 33,
+    "image_file": "retreat_25m\\rgb\\000033.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.005882026035536,
+        "y_m": 3.454789355402831,
+        "bbox": [
+          380.8393249511719,
+          240.80075073242188,
+          509.3634033203125,
+          328.8639831542969
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 34,
+    "image_file": "retreat_25m\\rgb\\000034.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.04015266096416,
+        "y_m": 3.4584399609348084,
+        "bbox": [
+          381.11724853515625,
+          240.721435546875,
+          509.2450256347656,
+          328.72454833984375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 35,
+    "image_file": "retreat_25m\\rgb\\000035.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.20139772184775,
+        "y_m": 3.5050060369272744,
+        "bbox": [
+          380.3785705566406,
+          240.7882080078125,
+          507.4396667480469,
+          328.0739440917969
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 36,
+    "image_file": "retreat_25m\\rgb\\000036.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500064,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.224815966934642,
+        "y_m": 3.5419903288823846,
+        "bbox": [
+          380.897216796875,
+          241.12998962402344,
+          503.17626953125,
+          327.9801940917969
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 37,
+    "image_file": "retreat_25m\\rgb\\000037.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.077944795087085,
+        "y_m": 3.48298926485992,
+        "bbox": [
+          380.7010498046875,
+          241.44717407226562,
+          507.5281066894531,
+          328.5712585449219
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 38,
+    "image_file": "retreat_25m\\rgb\\000038.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.00523044014417,
+        "y_m": 3.460098655430211,
+        "bbox": [
+          380.542724609375,
+          241.37501525878906,
+          509.0500793457031,
+          328.86663818359375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 39,
+    "image_file": "retreat_25m\\rgb\\000039.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.92516814927859,
+        "y_m": 3.4413540436540035,
+        "bbox": [
+          380.6273193359375,
+          241.3710479736328,
+          509.7454833984375,
+          329.1940002441406
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 40,
+    "image_file": "retreat_25m\\rgb\\000040.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.099970498040893,
+        "y_m": 3.4982958463421263,
+        "bbox": [
+          379.2090148925781,
+          241.3981170654297,
+          507.6678466796875,
+          328.4821472167969
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 41,
+    "image_file": "retreat_25m\\rgb\\000041.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999943,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.104199336829325,
+        "y_m": 3.473516663031828,
+        "bbox": [
+          380.5315856933594,
+          241.25599670410156,
+          509.2001953125,
+          328.4650573730469
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 42,
+    "image_file": "retreat_25m\\rgb\\000042.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999989,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.045449598632977,
+        "y_m": 3.4610421049624946,
+        "bbox": [
+          380.49761962890625,
+          240.95892333984375,
+          509.65972900390625,
+          328.7030334472656
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 43,
+    "image_file": "retreat_25m\\rgb\\000043.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999974,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.936635830440018,
+        "y_m": 3.442172562279428,
+        "bbox": [
+          380.56951904296875,
+          241.23065185546875,
+          509.9024353027344,
+          329.14697265625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 44,
+    "image_file": "retreat_25m\\rgb\\000044.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999974,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.900885944892803,
+        "y_m": 3.437085449109106,
+        "bbox": [
+          380.52313232421875,
+          241.28900146484375,
+          509.9267578125,
+          329.2937316894531
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 45,
+    "image_file": "retreat_25m\\rgb\\000045.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999994,
+    "truth_y_m": 3.476199,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.933092369230348,
+        "y_m": 3.4264523548541868,
+        "bbox": [
+          376.9189147949219,
+          241.1176300048828,
+          515.2730102539062,
+          329.1614990234375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 46,
+    "image_file": "retreat_25m\\rgb\\000046.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999992,
+    "truth_y_m": 3.294985,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.957352387430596,
+        "y_m": 3.3132706767944375,
+        "bbox": [
+          375.356689453125,
+          240.81809997558594,
+          530.0353393554688,
+          329.0621337890625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 47,
+    "image_file": "retreat_25m\\rgb\\000047.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000026,
+    "truth_y_m": 2.98117,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.841331829188828,
+        "y_m": 3.062475438361163,
+        "bbox": [
+          382.1332702636719,
+          240.49673461914062,
+          549.883056640625,
+          329.5392150878906
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 48,
+    "image_file": "retreat_25m\\rgb\\000048.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000022,
+    "truth_y_m": 2.618863,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.813687356117015,
+        "y_m": 2.7606488509391625,
+        "bbox": [
+          397.37664794921875,
+          240.16929626464844,
+          568.5615234375,
+          329.6535949707031
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 49,
+    "image_file": "retreat_25m\\rgb\\000049.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999996,
+    "truth_y_m": 2.305049,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.72583125390546,
+        "y_m": 2.4187123272323,
+        "bbox": [
+          420.8641357421875,
+          240.37429809570312,
+          582.9269409179688,
+          330.0189208984375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 50,
+    "image_file": "retreat_25m\\rgb\\000050.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000024,
+    "truth_y_m": 2.123834,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.76656821246253,
+        "y_m": 2.1656390562056878,
+        "bbox": [
+          444.8065490722656,
+          240.13209533691406,
+          588.3202514648438,
+          329.84918212890625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 51,
+    "image_file": "retreat_25m\\rgb\\000051.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000009,
+    "truth_y_m": 2.123895,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.68997413960824,
+        "y_m": 2.047625271406919,
+        "bbox": [
+          462.43157958984375,
+          240.44674682617188,
+          583.3726806640625,
+          330.1688232421875
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 52,
+    "image_file": "retreat_25m\\rgb\\000052.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000026,
+    "truth_y_m": 2.305049,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.713438019622732,
+        "y_m": 2.065480845564385,
+        "bbox": [
+          462.9051513671875,
+          240.9942626953125,
+          581.0971069335938,
+          330.0706787109375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 53,
+    "image_file": "retreat_25m\\rgb\\000053.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000037,
+    "truth_y_m": 2.618863,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": []
+  },
+  {
+    "case": "abort",
+    "source_frame": 54,
+    "image_file": "retreat_25m\\rgb\\000054.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000042,
+    "truth_y_m": 2.98117,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.451492644734504,
+        "y_m": 2.5386829666117046,
+        "bbox": [
+          429.77093505859375,
+          241.14537048339844,
+          556.8336181640625,
+          331.17779541015625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 55,
+    "image_file": "retreat_25m\\rgb\\000055.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 1,
+    "truth_x_m": 25.000022,
+    "truth_y_m": 3.294985,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.47340041509682,
+        "y_m": 2.875124019421564,
+        "bbox": [
+          415.0032043457031,
+          241.3805389404297,
+          533.0376586914062,
+          331.084228515625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 56,
+    "image_file": "retreat_25m\\rgb\\000056.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000009,
+    "truth_y_m": 3.476169,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.754988763986905,
+        "y_m": 3.2647927449304235,
+        "bbox": [
+          395.5213928222656,
+          241.01353454589844,
+          512.120361328125,
+          329.8973693847656
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 57,
+    "image_file": "retreat_25m\\rgb\\000057.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.91904080788663,
+        "y_m": 3.4280541142149246,
+        "bbox": [
+          383.07391357421875,
+          241.05902099609375,
+          508.7025451660156,
+          329.2191467285156
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 58,
+    "image_file": "retreat_25m\\rgb\\000058.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500064,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.944999992286974,
+        "y_m": 3.4741110000361055,
+        "bbox": [
+          379.2947998046875,
+          240.89306640625,
+          507.7039794921875,
+          329.1127014160156
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 59,
+    "image_file": "retreat_25m\\rgb\\000059.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.96865768271847,
+        "y_m": 3.4930771265647995,
+        "bbox": [
+          377.9417724609375,
+          240.822509765625,
+          507.31219482421875,
+          329.0158996582031
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 60,
+    "image_file": "retreat_25m\\rgb\\000060.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999974,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.957777536813133,
+        "y_m": 3.4895538187354083,
+        "bbox": [
+          377.8883972167969,
+          240.8640899658203,
+          507.5797424316406,
+          329.0603942871094
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 61,
+    "image_file": "retreat_25m\\rgb\\000061.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500064,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.02402867544507,
+        "y_m": 3.51059136600717,
+        "bbox": [
+          376.6076965332031,
+          240.86349487304688,
+          507.6063537597656,
+          328.79010009765625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 62,
+    "image_file": "retreat_25m\\rgb\\000062.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999974,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.13041435224435,
+        "y_m": 3.5119521550096717,
+        "bbox": [
+          377.9393615722656,
+          240.82864379882812,
+          507.914306640625,
+          328.3592529296875
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 63,
+    "image_file": "retreat_25m\\rgb\\000063.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.119564353176784,
+        "y_m": 3.49957849588179,
+        "bbox": [
+          378.57769775390625,
+          241.05958557128906,
+          508.4831848144531,
+          328.40301513671875
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 64,
+    "image_file": "retreat_25m\\rgb\\000064.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.12389104503839,
+        "y_m": 3.492474132100606,
+        "bbox": [
+          379.0819091796875,
+          240.69847106933594,
+          508.8489074707031,
+          328.38555908203125
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 65,
+    "image_file": "retreat_25m\\rgb\\000065.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.082030001394525,
+        "y_m": 3.4808536649153754,
+        "bbox": [
+          379.4695739746094,
+          240.78440856933594,
+          509.0680236816406,
+          328.5547180175781
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 66,
+    "image_file": "retreat_25m\\rgb\\000066.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.12630470045156,
+        "y_m": 3.482616092477916,
+        "bbox": [
+          379.8160400390625,
+          240.60110473632812,
+          509.2616271972656,
+          328.3758239746094
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 67,
+    "image_file": "retreat_25m\\rgb\\000067.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.080439465839916,
+        "y_m": 3.4723673677393823,
+        "bbox": [
+          380.0657653808594,
+          240.3472442626953,
+          509.39971923828125,
+          328.5611572265625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 68,
+    "image_file": "retreat_25m\\rgb\\000068.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.080612831272923,
+        "y_m": 3.4690115639682215,
+        "bbox": [
+          380.3089599609375,
+          240.21803283691406,
+          509.5368347167969,
+          328.5604553222656
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 69,
+    "image_file": "retreat_25m\\rgb\\000069.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999974,
+    "truth_y_m": 3.499973,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.068762049428496,
+        "y_m": 3.4658191311278443,
+        "bbox": [
+          380.3993225097656,
+          240.19203186035156,
+          509.6083679199219,
+          328.60845947265625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 70,
+    "image_file": "retreat_25m\\rgb\\000070.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.060534579324592,
+        "y_m": 3.463529345511704,
+        "bbox": [
+          380.4604187011719,
+          240.18838500976562,
+          509.66802978515625,
+          328.6418151855469
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 71,
+    "image_file": "retreat_25m\\rgb\\000071.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.051448175235297,
+        "y_m": 3.461576759859404,
+        "bbox": [
+          380.49432373046875,
+          240.1993865966797,
+          509.70269775390625,
+          328.6786804199219
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 72,
+    "image_file": "retreat_25m\\rgb\\000072.png",
+    "preview": 1,
+    "confirmation": 0,
+    "preview_track_ids": [
+      1
+    ],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.03172758294666,
+        "y_m": 3.458142858082832,
+        "bbox": [
+          380.50579833984375,
+          240.4629364013672,
+          509.7496337890625,
+          328.7587890625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 73,
+    "image_file": "retreat_25m\\rgb\\000073.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.029648528498715,
+        "y_m": 3.4575217183988176,
+        "bbox": [
+          380.5223083496094,
+          240.31504821777344,
+          509.76849365234375,
+          328.7672424316406
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 74,
+    "image_file": "retreat_25m\\rgb\\000074.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999974,
+    "truth_y_m": 3.500064,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.02516893455914,
+        "y_m": 3.4561682101681948,
+        "bbox": [
+          380.55810546875,
+          240.26951599121094,
+          509.8106384277344,
+          328.78546142578125
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 75,
+    "image_file": "retreat_25m\\rgb\\000075.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.018059133842254,
+        "y_m": 3.455001143134348,
+        "bbox": [
+          380.561279296875,
+          240.2633819580078,
+          509.8205871582031,
+          328.81439208984375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 76,
+    "image_file": "retreat_25m\\rgb\\000076.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.013681407977685,
+        "y_m": 3.4540016646000398,
+        "bbox": [
+          380.57769775390625,
+          240.2652130126953,
+          509.84393310546875,
+          328.83221435546875
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 77,
+    "image_file": "retreat_25m\\rgb\\000077.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.006698432059114,
+        "y_m": 3.452582237136267,
+        "bbox": [
+          380.5926208496094,
+          240.4962921142578,
+          509.87274169921875,
+          328.86065673828125
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 78,
+    "image_file": "retreat_25m\\rgb\\000078.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 24.001351634915235,
+        "y_m": 3.4518087686364414,
+        "bbox": [
+          380.58941650390625,
+          240.59274291992188,
+          509.87408447265625,
+          328.8824462890625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 79,
+    "image_file": "retreat_25m\\rgb\\000079.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999974,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.99885131199503,
+        "y_m": 3.451233583497052,
+        "bbox": [
+          380.5997314453125,
+          240.8435821533203,
+          509.8869934082031,
+          328.89263916015625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 80,
+    "image_file": "retreat_25m\\rgb\\000080.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999974,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.991458279172274,
+        "y_m": 3.446059922151842,
+        "bbox": [
+          380.82470703125,
+          240.51304626464844,
+          510.122802734375,
+          328.92279052734375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 81,
+    "image_file": "retreat_25m\\rgb\\000081.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.990755137233347,
+        "y_m": 3.447950463745192,
+        "bbox": [
+          380.7072448730469,
+          240.59825134277344,
+          510.0151062011719,
+          328.9256591796875
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 82,
+    "image_file": "retreat_25m\\rgb\\000082.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.987135374447867,
+        "y_m": 3.448512734839931,
+        "bbox": [
+          380.64642333984375,
+          240.63638305664062,
+          509.95208740234375,
+          328.9404296875
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 83,
+    "image_file": "retreat_25m\\rgb\\000083.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.989251752381936,
+        "y_m": 3.4489266702634067,
+        "bbox": [
+          380.641845703125,
+          240.6402587890625,
+          509.9452209472656,
+          328.9317932128906
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 84,
+    "image_file": "retreat_25m\\rgb\\000084.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999974,
+    "truth_y_m": 3.500064,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.983359751899627,
+        "y_m": 3.4484606724093076,
+        "bbox": [
+          380.6141357421875,
+          240.8782196044922,
+          509.9272766113281,
+          328.9558410644531
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 85,
+    "image_file": "retreat_25m\\rgb\\000085.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.98276922040419,
+        "y_m": 3.4481372767122087,
+        "bbox": [
+          380.6246643066406,
+          240.9596405029297,
+          509.94342041015625,
+          328.958251953125
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 86,
+    "image_file": "retreat_25m\\rgb\\000086.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500034,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.977904079110505,
+        "y_m": 3.447412990940819,
+        "bbox": [
+          380.622802734375,
+          241.00450134277344,
+          509.9459228515625,
+          328.9781188964844
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 87,
+    "image_file": "retreat_25m\\rgb\\000087.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500064,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.973130589561585,
+        "y_m": 3.44672331279775,
+        "bbox": [
+          380.619384765625,
+          240.58580017089844,
+          509.9476013183594,
+          328.99761962890625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 88,
+    "image_file": "retreat_25m\\rgb\\000088.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 25.000004,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.972839313045313,
+        "y_m": 3.446639234663848,
+        "bbox": [
+          380.6189880371094,
+          240.63592529296875,
+          509.95263671875,
+          328.9988098144531
+        ]
+      }
+    ]
+  },
+  {
+    "case": "abort",
+    "source_frame": 89,
+    "image_file": "retreat_25m\\rgb\\000089.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 24.999974,
+    "truth_y_m": 3.500003,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 23.971644408573052,
+        "y_m": 3.446463281390792,
+        "bbox": [
+          380.61749267578125,
+          240.663818359375,
+          509.9540710449219,
+          329.0036926269531
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 0,
+    "image_file": "cutin_35m\\rgb\\000000.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999994,
+    "truth_y_m": 3.500014,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.00379670812159,
+        "y_m": 3.47593881917935,
+        "bbox": [
+          453.0,
+          194.33334350585938,
+          552.3333740234375,
+          300.3333435058594
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 1,
+    "image_file": "cutin_35m\\rgb\\000001.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999994,
+    "truth_y_m": 3.500014,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 33.96551365466374,
+        "y_m": 3.4745185960944713,
+        "bbox": [
+          452.5639343261719,
+          194.3162384033203,
+          552.5662841796875,
+          300.4099426269531
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 2,
+    "image_file": "cutin_35m\\rgb\\000002.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999994,
+    "truth_y_m": 3.500014,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.06253570828884,
+        "y_m": 3.485798487245759,
+        "bbox": [
+          452.43170166015625,
+          194.3074951171875,
+          552.6066284179688,
+          300.2161560058594
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 3,
+    "image_file": "cutin_35m\\rgb\\000003.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999994,
+    "truth_y_m": 3.500014,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.39214586633306,
+        "y_m": 3.526587415088338,
+        "bbox": [
+          452.4549865722656,
+          194.5557403564453,
+          552.0823364257812,
+          299.5661315917969
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 4,
+    "image_file": "cutin_35m\\rgb\\000004.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999994,
+    "truth_y_m": 3.500044,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.328911651263766,
+        "y_m": 3.513768183680277,
+        "bbox": [
+          453.0247802734375,
+          194.45458984375,
+          551.9987182617188,
+          299.6898498535156
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 5,
+    "image_file": "cutin_35m\\rgb\\000005.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999994,
+    "truth_y_m": 3.500044,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.31009953064023,
+        "y_m": 3.5100374931100555,
+        "bbox": [
+          453.238525390625,
+          194.47703552246094,
+          551.9234619140625,
+          299.72674560546875
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 6,
+    "image_file": "cutin_35m\\rgb\\000006.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.00001,
+    "truth_y_m": 3.500075,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.08074999867089,
+        "y_m": 3.4793813224361494,
+        "bbox": [
+          453.3000183105469,
+          194.6425323486328,
+          552.3939819335938,
+          300.1799011230469
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 7,
+    "image_file": "cutin_35m\\rgb\\000007.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999994,
+    "truth_y_m": 3.500044,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.09786312919608,
+        "y_m": 3.4778907122532146,
+        "bbox": [
+          453.3299865722656,
+          194.70755004882812,
+          552.6217651367188,
+          300.1458740234375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 8,
+    "image_file": "cutin_35m\\rgb\\000008.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999994,
+    "truth_y_m": 3.499983,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.23710443237552,
+        "y_m": 3.4860169416800426,
+        "bbox": [
+          453.3328552246094,
+          194.49386596679688,
+          553.116943359375,
+          299.87030029296875
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 9,
+    "image_file": "cutin_35m\\rgb\\000009.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999994,
+    "truth_y_m": 3.499983,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.07795830637042,
+        "y_m": 3.4774044438203364,
+        "bbox": [
+          453.38922119140625,
+          194.61036682128906,
+          552.437744140625,
+          300.1854553222656
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 10,
+    "image_file": "cutin_35m\\rgb\\000010.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000009,
+    "truth_y_m": 3.499983,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 33.89958661504812,
+        "y_m": 3.4699322903205325,
+        "bbox": [
+          452.8561096191406,
+          194.64495849609375,
+          552.0928344726562,
+          300.5422668457031
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 11,
+    "image_file": "cutin_35m\\rgb\\000011.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000009,
+    "truth_y_m": 3.500044,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 33.92847357694589,
+        "y_m": 3.469929109955135,
+        "bbox": [
+          452.69921875,
+          194.4559326171875,
+          552.4886474609375,
+          300.4842224121094
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 12,
+    "image_file": "cutin_35m\\rgb\\000012.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999994,
+    "truth_y_m": 3.500044,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 33.9777516209344,
+        "y_m": 3.486146669093098,
+        "bbox": [
+          451.7348937988281,
+          194.35397338867188,
+          552.57666015625,
+          300.38543701171875
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 13,
+    "image_file": "cutin_35m\\rgb\\000013.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000009,
+    "truth_y_m": 3.500044,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 33.80282799428241,
+        "y_m": 3.4759164371317466,
+        "bbox": [
+          451.3871154785156,
+          194.6234588623047,
+          552.2836303710938,
+          300.7374267578125
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 14,
+    "image_file": "cutin_35m\\rgb\\000014.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999994,
+    "truth_y_m": 3.500014,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 33.74991423916146,
+        "y_m": 3.485797828813208,
+        "bbox": [
+          450.1164245605469,
+          194.7278594970703,
+          552.325927734375,
+          300.8446350097656
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 15,
+    "image_file": "cutin_35m\\rgb\\000015.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999994,
+    "truth_y_m": 3.500014,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 33.78551791527347,
+        "y_m": 3.4894032411184304,
+        "bbox": [
+          450.3590393066406,
+          194.71214294433594,
+          552.0946655273438,
+          300.7724609375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 16,
+    "image_file": "cutin_35m\\rgb\\000016.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999979,
+    "truth_y_m": 3.500014,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 33.770408997534446,
+        "y_m": 3.480115075589699,
+        "bbox": [
+          450.9487609863281,
+          194.7154998779297,
+          552.1174926757812,
+          300.8030700683594
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 17,
+    "image_file": "cutin_35m\\rgb\\000017.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000009,
+    "truth_y_m": 3.500014,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 33.78392050909134,
+        "y_m": 3.4684530673393335,
+        "bbox": [
+          451.8210144042969,
+          194.6967010498047,
+          552.2857666015625,
+          300.77569580078125
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 18,
+    "image_file": "cutin_35m\\rgb\\000018.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999994,
+    "truth_y_m": 3.500014,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 33.77795420244516,
+        "y_m": 3.4634251299394303,
+        "bbox": [
+          452.1667785644531,
+          194.55645751953125,
+          552.2903442382812,
+          300.78778076171875
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 19,
+    "image_file": "cutin_35m\\rgb\\000019.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000025,
+    "truth_y_m": 3.500044,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 33.83588490990816,
+        "y_m": 3.469495210623736,
+        "bbox": [
+          452.005859375,
+          194.60421752929688,
+          552.4500122070312,
+          300.6706237792969
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 20,
+    "image_file": "cutin_35m\\rgb\\000020.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999979,
+    "truth_y_m": 3.500044,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 33.816864228767784,
+        "y_m": 3.488091122263943,
+        "bbox": [
+          450.1761474609375,
+          194.62124633789062,
+          552.64404296875,
+          300.70904541015625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 21,
+    "image_file": "cutin_35m\\rgb\\000021.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999994,
+    "truth_y_m": 3.500075,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 33.83886311376756,
+        "y_m": 3.470749906463291,
+        "bbox": [
+          451.7344665527344,
+          194.6303253173828,
+          552.646484375,
+          300.66461181640625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 22,
+    "image_file": "cutin_35m\\rgb\\000022.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999979,
+    "truth_y_m": 3.499983,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 33.80916546800162,
+        "y_m": 3.458399435988404,
+        "bbox": [
+          452.37615966796875,
+          194.6637725830078,
+          552.7396850585938,
+          300.724609375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 23,
+    "image_file": "cutin_35m\\rgb\\000023.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000024,
+    "truth_y_m": 3.499983,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 33.860618686998215,
+        "y_m": 3.4639604489140967,
+        "bbox": [
+          452.9670104980469,
+          194.616455078125,
+          552.1332397460938,
+          300.6207275390625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 24,
+    "image_file": "cutin_35m\\rgb\\000024.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999994,
+    "truth_y_m": 3.499983,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 33.84045069962308,
+        "y_m": 3.4600963105203952,
+        "bbox": [
+          453.01861572265625,
+          194.65760803222656,
+          552.2214965820312,
+          300.6614074707031
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 25,
+    "image_file": "cutin_35m\\rgb\\000025.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999994,
+    "truth_y_m": 3.499983,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 33.85806039922718,
+        "y_m": 3.4666356440763835,
+        "bbox": [
+          453.061279296875,
+          194.65472412109375,
+          551.8054809570312,
+          300.6258850097656
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 26,
+    "image_file": "cutin_35m\\rgb\\000026.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999994,
+    "truth_y_m": 3.500014,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 33.81585261904555,
+        "y_m": 3.456616584233621,
+        "bbox": [
+          453.35986328125,
+          194.54466247558594,
+          551.9530639648438,
+          300.7110900878906
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 27,
+    "image_file": "cutin_35m\\rgb\\000027.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999994,
+    "truth_y_m": 3.500014,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 33.878643827669094,
+        "y_m": 3.4735141778637133,
+        "bbox": [
+          452.9799499511719,
+          194.5804443359375,
+          551.5115966796875,
+          300.58441162109375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 28,
+    "image_file": "cutin_35m\\rgb\\000028.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999994,
+    "truth_y_m": 3.500044,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.08127157527978,
+        "y_m": 3.493877914413176,
+        "bbox": [
+          452.9825439453125,
+          194.60601806640625,
+          551.5728759765625,
+          300.1788635253906
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 29,
+    "image_file": "cutin_35m\\rgb\\000029.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000009,
+    "truth_y_m": 3.500014,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 33.942403397767386,
+        "y_m": 3.4856527720889483,
+        "bbox": [
+          452.728271484375,
+          194.6190643310547,
+          551.3297729492188,
+          300.4562683105469
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 30,
+    "image_file": "cutin_35m\\rgb\\000030.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999991,
+    "truth_y_m": 3.495039,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 33.97805654178347,
+        "y_m": 3.486573720518031,
+        "bbox": [
+          452.6288146972656,
+          194.48358154296875,
+          551.6514892578125,
+          300.38482666015625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 31,
+    "image_file": "cutin_35m\\rgb\\000031.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000014,
+    "truth_y_m": 3.480268,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.02355216267979,
+        "y_m": 3.4859952665133505,
+        "bbox": [
+          452.06640625,
+          194.2998809814453,
+          552.6353149414062,
+          300.29388427734375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 32,
+    "image_file": "cutin_35m\\rgb\\000032.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000001,
+    "truth_y_m": 3.455702,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 33.81783060014196,
+        "y_m": 3.4547468647133215,
+        "bbox": [
+          452.3493347167969,
+          194.4026336669922,
+          553.1285400390625,
+          300.70709228515625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 33,
+    "image_file": "cutin_35m\\rgb\\000033.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999998,
+    "truth_y_m": 3.42143,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.09376359208402,
+        "y_m": 3.450648269649978,
+        "bbox": [
+          452.9940185546875,
+          194.290283203125,
+          555.071044921875,
+          300.1540222167969
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 34,
+    "image_file": "cutin_35m\\rgb\\000034.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000038,
+    "truth_y_m": 3.377759,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.08788473639485,
+        "y_m": 3.4147251891296646,
+        "bbox": [
+          453.6968994140625,
+          194.23858642578125,
+          557.15185546875,
+          300.16571044921875
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 35,
+    "image_file": "cutin_35m\\rgb\\000035.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000044,
+    "truth_y_m": 3.324841,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.150801945384416,
+        "y_m": 3.3792997538446867,
+        "bbox": [
+          454.8363952636719,
+          194.46978759765625,
+          559.3046875,
+          300.04083251953125
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 36,
+    "image_file": "cutin_35m\\rgb\\000036.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999988,
+    "truth_y_m": 3.263074,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.06941739603688,
+        "y_m": 3.3173730399111827,
+        "bbox": [
+          456.56549072265625,
+          194.3584442138672,
+          561.8121948242188,
+          300.20245361328125
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 37,
+    "image_file": "cutin_35m\\rgb\\000037.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000007,
+    "truth_y_m": 3.19273,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.182827840049,
+        "y_m": 3.261688767073117,
+        "bbox": [
+          458.6279296875,
+          194.05567932128906,
+          565.0109252929688,
+          299.9774475097656
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 38,
+    "image_file": "cutin_35m\\rgb\\000038.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000011,
+    "truth_y_m": 3.114238,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.20168339498995,
+        "y_m": 3.1936534539678263,
+        "bbox": [
+          461.1483459472656,
+          193.9551239013672,
+          567.9789428710938,
+          299.940185546875
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 39,
+    "image_file": "cutin_35m\\rgb\\000039.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999988,
+    "truth_y_m": 3.027965,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.01487093875172,
+        "y_m": 3.105649966282078,
+        "bbox": [
+          463.3828125,
+          194.1742401123047,
+          571.2919921875,
+          300.31121826171875
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 40,
+    "image_file": "cutin_35m\\rgb\\000040.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999999,
+    "truth_y_m": 2.93455,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 33.89843339316154,
+        "y_m": 3.0006007866811024,
+        "bbox": [
+          466.96026611328125,
+          194.0605010986328,
+          575.1829223632812,
+          300.5445861816406
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 41,
+    "image_file": "cutin_35m\\rgb\\000041.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000001,
+    "truth_y_m": 2.83436,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 33.98353081979196,
+        "y_m": 2.904761045636731,
+        "bbox": [
+          471.01837158203125,
+          194.3046417236328,
+          579.3096313476562,
+          300.3738708496094
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 42,
+    "image_file": "cutin_35m\\rgb\\000042.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999997,
+    "truth_y_m": 2.728127,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 33.658524153716066,
+        "y_m": 2.776151952355545,
+        "bbox": [
+          475.0003662109375,
+          194.32383728027344,
+          583.3359375,
+          301.0306091308594
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 43,
+    "image_file": "cutin_35m\\rgb\\000043.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000003,
+    "truth_y_m": 2.616341,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 33.2039313857125,
+        "y_m": 2.625259394645763,
+        "bbox": [
+          479.5600280761719,
+          194.37030029296875,
+          587.8983154296875,
+          301.97119140625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 44,
+    "image_file": "cutin_35m\\rgb\\000044.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000006,
+    "truth_y_m": 2.49961,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 33.27425471301401,
+        "y_m": 2.5099355874354896,
+        "bbox": [
+          484.464111328125,
+          194.36709594726562,
+          592.7687377929688,
+          301.823974609375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 45,
+    "image_file": "cutin_35m\\rgb\\000045.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999979,
+    "truth_y_m": 2.37876,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 33.75869890042297,
+        "y_m": 2.4312630198627896,
+        "bbox": [
+          488.8858947753906,
+          194.3390655517578,
+          597.575439453125,
+          300.8268127441406
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 46,
+    "image_file": "cutin_35m\\rgb\\000046.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999999,
+    "truth_y_m": 2.254217,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 33.98013015148344,
+        "y_m": 2.3164130059772594,
+        "bbox": [
+          493.582763671875,
+          194.31578063964844,
+          603.2457275390625,
+          300.38067626953125
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 47,
+    "image_file": "cutin_35m\\rgb\\000047.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000009,
+    "truth_y_m": 2.126835,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.12169717777781,
+        "y_m": 2.177925546543725,
+        "bbox": [
+          499.2300109863281,
+          194.54393005371094,
+          609.277587890625,
+          300.0985412597656
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 48,
+    "image_file": "cutin_35m\\rgb\\000048.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999997,
+    "truth_y_m": 1.997379,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.18032771201803,
+        "y_m": 2.057952454340989,
+        "bbox": [
+          504.6925048828125,
+          194.6398468017578,
+          613.545166015625,
+          299.9823913574219
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 49,
+    "image_file": "cutin_35m\\rgb\\000049.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000025,
+    "truth_y_m": 1.86658,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.41247353497373,
+        "y_m": 1.9354167959625221,
+        "bbox": [
+          510.6635437011719,
+          194.63401794433594,
+          618.2515258789062,
+          299.5264587402344
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 50,
+    "image_file": "cutin_35m\\rgb\\000050.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 1,
+    "abort": 0,
+    "truth_x_m": 35.00002,
+    "truth_y_m": 1.734987,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.28599660856881,
+        "y_m": 1.7967217950581107,
+        "bbox": [
+          515.8993530273438,
+          194.68238830566406,
+          623.3154907226562,
+          299.7740783691406
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 51,
+    "image_file": "cutin_35m\\rgb\\000051.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000015,
+    "truth_y_m": 1.603608,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.19391314242994,
+        "y_m": 1.6711360975884653,
+        "bbox": [
+          521.3685302734375,
+          194.53431701660156,
+          627.3274536132812,
+          299.9555358886719
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 52,
+    "image_file": "cutin_35m\\rgb\\000052.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000029,
+    "truth_y_m": 1.472931,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.20041642839874,
+        "y_m": 1.5341791098655302,
+        "bbox": [
+          527.2197875976562,
+          194.59445190429688,
+          632.260498046875,
+          299.94268798828125
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 53,
+    "image_file": "cutin_35m\\rgb\\000053.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000018,
+    "truth_y_m": 1.343902,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.185004180794394,
+        "y_m": 1.3947594811964572,
+        "bbox": [
+          533.0574340820312,
+          194.64947509765625,
+          637.3248291015625,
+          299.97314453125
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 54,
+    "image_file": "cutin_35m\\rgb\\000054.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000015,
+    "truth_y_m": 1.2171,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.338504738141744,
+        "y_m": 1.283949654178602,
+        "bbox": [
+          538.2506713867188,
+          194.6273193359375,
+          641.300048828125,
+          299.6710510253906
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 55,
+    "image_file": "cutin_35m\\rgb\\000055.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999992,
+    "truth_y_m": 1.093351,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.38127279913362,
+        "y_m": 1.1680252477324438,
+        "bbox": [
+          543.9695434570312,
+          194.39747619628906,
+          644.7662963867188,
+          299.5873718261719
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 56,
+    "image_file": "cutin_35m\\rgb\\000056.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000014,
+    "truth_y_m": 0.973355,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.23380665861708,
+        "y_m": 1.036557903100856,
+        "bbox": [
+          548.8699340820312,
+          194.59568786621094,
+          649.7826538085938,
+          299.8768005371094
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 57,
+    "image_file": "cutin_35m\\rgb\\000057.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000021,
+    "truth_y_m": 0.857754,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.193588816484855,
+        "y_m": 0.9249126519460094,
+        "bbox": [
+          554.0740356445312,
+          194.60592651367188,
+          653.2532958984375,
+          299.9561767578125
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 58,
+    "image_file": "cutin_35m\\rgb\\000058.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000016,
+    "truth_y_m": 0.747188,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 33.64070700709241,
+        "y_m": 0.7931254406298417,
+        "bbox": [
+          559.5059204101562,
+          194.39984130859375,
+          657.1322631835938,
+          301.0669860839844
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 59,
+    "image_file": "cutin_35m\\rgb\\000059.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000001,
+    "truth_y_m": 0.642176,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.212873935070384,
+        "y_m": 0.6859207106824499,
+        "bbox": [
+          564.5049438476562,
+          194.10137939453125,
+          661.6315307617188,
+          299.9180908203125
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 60,
+    "image_file": "cutin_35m\\rgb\\000060.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000009,
+    "truth_y_m": 0.543543,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.201822458124305,
+        "y_m": 0.5887108624355377,
+        "bbox": [
+          569.2939453125,
+          194.2137908935547,
+          664.4609375,
+          299.9399108886719
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 61,
+    "image_file": "cutin_35m\\rgb\\000061.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.99998,
+    "truth_y_m": 0.451715,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.206133986932386,
+        "y_m": 0.5025775398701099,
+        "bbox": [
+          573.0401000976562,
+          194.27389526367188,
+          667.4859008789062,
+          299.931396484375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 62,
+    "image_file": "cutin_35m\\rgb\\000062.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999978,
+    "truth_y_m": 0.367211,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.34085712405603,
+        "y_m": 0.4203522101317681,
+        "bbox": [
+          576.01953125,
+          194.5325469970703,
+          671.0966796875,
+          299.66644287109375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 63,
+    "image_file": "cutin_35m\\rgb\\000063.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000036,
+    "truth_y_m": 0.29055,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.52871585307744,
+        "y_m": 0.3473752441897711,
+        "bbox": [
+          577.7271728515625,
+          194.6441650390625,
+          675.2485961914062,
+          299.3005065917969
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 64,
+    "image_file": "cutin_35m\\rgb\\000064.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.0,
+    "truth_y_m": 0.222068,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.330453029013306,
+        "y_m": 0.2820961405597403,
+        "bbox": [
+          579.9934692382812,
+          194.58389282226562,
+          677.9315795898438,
+          299.68682861328125
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 65,
+    "image_file": "cutin_35m\\rgb\\000065.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999997,
+    "truth_y_m": 0.162284,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.7741790823892,
+        "y_m": 0.2318931731934359,
+        "bbox": [
+          581.106201171875,
+          194.70068359375,
+          680.9832763671875,
+          298.82843017578125
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 66,
+    "image_file": "cutin_35m\\rgb\\000066.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999995,
+    "truth_y_m": 0.111533,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.53284389599663,
+        "y_m": 0.19823040875898693,
+        "bbox": [
+          579.5723266601562,
+          194.6533660888672,
+          685.0081176757812,
+          299.2925109863281
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 67,
+    "image_file": "cutin_35m\\rgb\\000067.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000028,
+    "truth_y_m": 0.069968,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.37440263431999,
+        "y_m": 0.19466013566297793,
+        "bbox": [
+          568.0059814453125,
+          194.5718994140625,
+          696.7810668945312,
+          299.6007995605469
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 68,
+    "image_file": "cutin_35m\\rgb\\000068.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000002,
+    "truth_y_m": 0.037863,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.02517275028932,
+        "y_m": 0.15097481477543018,
+        "bbox": [
+          569.065673828125,
+          194.47821044921875,
+          699.0120239257812,
+          300.2906494140625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 69,
+    "image_file": "cutin_35m\\rgb\\000069.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000013,
+    "truth_y_m": 0.015493,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.24842706953385,
+        "y_m": 0.10121060828619506,
+        "bbox": [
+          576.8048706054688,
+          194.5336456298828,
+          695.2557373046875,
+          299.8479919433594
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 70,
+    "image_file": "cutin_35m\\rgb\\000070.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000028,
+    "truth_y_m": 0.002981,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.41464848084982,
+        "y_m": 0.08139456850842715,
+        "bbox": [
+          585.8662719726562,
+          194.44390869140625,
+          687.7802124023438,
+          299.522216796875
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 71,
+    "image_file": "cutin_35m\\rgb\\000071.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000048,
+    "truth_y_m": -1e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.46974126887993,
+        "y_m": 0.0035815447894126523,
+        "bbox": [
+          594.3321533203125,
+          194.3924560546875,
+          685.3887329101562,
+          299.4149475097656
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 72,
+    "image_file": "cutin_35m\\rgb\\000072.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000018,
+    "truth_y_m": 2.1e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.341090822708125,
+        "y_m": -0.03225098640485353,
+        "bbox": [
+          598.0288696289062,
+          194.62489318847656,
+          684.4940795898438,
+          299.6659851074219
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 73,
+    "image_file": "cutin_35m\\rgb\\000073.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000017,
+    "truth_y_m": -4e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.298471116880194,
+        "y_m": -0.040489508955389504,
+        "bbox": [
+          599.0978393554688,
+          194.68838500976562,
+          684.0736083984375,
+          299.74957275390625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 74,
+    "image_file": "cutin_35m\\rgb\\000074.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000018,
+    "truth_y_m": 2.1e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.22207616835664,
+        "y_m": -0.04127692194942736,
+        "bbox": [
+          599.3504028320312,
+          194.59564208984375,
+          683.8900756835938,
+          299.8999328613281
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 75,
+    "image_file": "cutin_35m\\rgb\\000075.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000017,
+    "truth_y_m": -1e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.18148513236849,
+        "y_m": -0.03916537044641234,
+        "bbox": [
+          599.3031005859375,
+          194.56494140625,
+          683.7753295898438,
+          299.9801025390625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 76,
+    "image_file": "cutin_35m\\rgb\\000076.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000017,
+    "truth_y_m": -1e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.16331513724233,
+        "y_m": -0.0370828334495228,
+        "bbox": [
+          599.1962890625,
+          194.5440673828125,
+          683.7200317382812,
+          300.01605224609375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 77,
+    "image_file": "cutin_35m\\rgb\\000077.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000018,
+    "truth_y_m": 2.1e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.14695124216527,
+        "y_m": -0.034644482948485336,
+        "bbox": [
+          599.05810546875,
+          194.5414276123047,
+          683.6677856445312,
+          300.0484619140625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 78,
+    "image_file": "cutin_35m\\rgb\\000078.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000017,
+    "truth_y_m": -4e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.133449969517876,
+        "y_m": -0.026378625597863765,
+        "bbox": [
+          598.9155883789062,
+          194.54669189453125,
+          683.1607666015625,
+          300.0752258300781
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 79,
+    "image_file": "cutin_35m\\rgb\\000079.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000017,
+    "truth_y_m": -1e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.126265018607526,
+        "y_m": -0.028276962249257406,
+        "bbox": [
+          598.8079833984375,
+          194.53761291503906,
+          683.4182739257812,
+          300.0894775390625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 80,
+    "image_file": "cutin_35m\\rgb\\000080.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999987,
+    "truth_y_m": 2.1e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.17195037064022,
+        "y_m": -0.028004242253092882,
+        "bbox": [
+          598.7095947265625,
+          194.65533447265625,
+          683.4921875,
+          299.99896240234375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 81,
+    "image_file": "cutin_35m\\rgb\\000081.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000017,
+    "truth_y_m": -1e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.1346964953262,
+        "y_m": -0.027421795238677212,
+        "bbox": [
+          598.6356811523438,
+          194.57667541503906,
+          683.522705078125,
+          300.07275390625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 82,
+    "image_file": "cutin_35m\\rgb\\000082.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000018,
+    "truth_y_m": 5.1e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.17245937140447,
+        "y_m": -0.02581934996126809,
+        "bbox": [
+          598.538330078125,
+          194.66090393066406,
+          683.4916381835938,
+          299.9979553222656
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 83,
+    "image_file": "cutin_35m\\rgb\\000083.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000018,
+    "truth_y_m": 2.1e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.19094811000393,
+        "y_m": -0.013505949643873855,
+        "bbox": [
+          598.4754028320312,
+          194.68238830566406,
+          682.5858764648438,
+          299.9613952636719
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 84,
+    "image_file": "cutin_35m\\rgb\\000084.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000018,
+    "truth_y_m": 2.1e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.18901803195291,
+        "y_m": -0.008090831857504548,
+        "bbox": [
+          598.4046630859375,
+          194.4724578857422,
+          682.2311401367188,
+          299.9652099609375
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 85,
+    "image_file": "cutin_35m\\rgb\\000085.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000017,
+    "truth_y_m": -1e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.188045356771724,
+        "y_m": -0.005971834751107015,
+        "bbox": [
+          598.3609008789062,
+          194.6094512939453,
+          682.1083984375,
+          299.9671325683594
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 86,
+    "image_file": "cutin_35m\\rgb\\000086.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000017,
+    "truth_y_m": -4e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.18383108261395,
+        "y_m": -0.004725458431249344,
+        "bbox": [
+          598.3172607421875,
+          194.6666259765625,
+          682.0541381835938,
+          299.9754638671875
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 87,
+    "image_file": "cutin_35m\\rgb\\000087.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000018,
+    "truth_y_m": 2.1e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.11951366723863,
+        "y_m": -0.0038700043466471535,
+        "bbox": [
+          598.276611328125,
+          194.58541870117188,
+          682.0281372070312,
+          300.1028747558594
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 88,
+    "image_file": "cutin_35m\\rgb\\000088.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 35.000017,
+    "truth_y_m": -4e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.037928902117436,
+        "y_m": -0.003352583562652243,
+        "bbox": [
+          598.2435302734375,
+          194.4420166015625,
+          682.0211181640625,
+          300.26519775390625
+        ]
+      }
+    ]
+  },
+  {
+    "case": "outside_30m",
+    "source_frame": 89,
+    "image_file": "cutin_35m\\rgb\\000089.png",
+    "preview": 0,
+    "confirmation": 0,
+    "preview_track_ids": [],
+    "confirmation_track_ids": [],
+    "manual_crossing": 0,
+    "abort": 0,
+    "truth_x_m": 34.999987,
+    "truth_y_m": -1e-05,
+    "lane_left_m": 1.75,
+    "lane_right_m": -1.75,
+    "target_track_id": 1,
+    "tracks": [
+      {
+        "track_id": 1,
+        "x_m": 34.01135693850251,
+        "y_m": -0.0031853563265589243,
+        "bbox": [
+          598.22412109375,
+          194.38002014160156,
+          682.0275268554688,
+          300.3182373046875
+        ]
+      }
+    ]
+  }
+]

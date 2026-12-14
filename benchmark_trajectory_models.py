@@ -100,10 +100,10 @@ class LSTMResidualPredictor(nn.Module):
 
 
 class TransformerResidualPredictor(nn.Module):
-    def __init__(self, obs_len: int, pred_len: int, d_model: int = 16) -> None:
+    def __init__(self, obs_len: int, pred_len: int, d_model: int = 16, *, input_size: int = 4) -> None:
         super().__init__()
         self.pred_len = pred_len
-        self.input_projection = nn.Linear(4, d_model)
+        self.input_projection = nn.Linear(input_size, d_model)
         encoder_layer = nn.TransformerEncoderLayer(
             d_model=d_model,
             nhead=2,
@@ -323,6 +323,9 @@ def train_once(
     arrays: dict[str, tuple[np.ndarray, np.ndarray, np.ndarray]],
     args: argparse.Namespace,
     device: torch.device,
+    *,
+    loss_beta: float = 0.005,
+    report_progress: bool = False,
 ) -> tuple[nn.Module, int, float, int, float]:
     loaders = {
         split: make_loader(
@@ -333,13 +336,13 @@ def train_once(
             split == "train",
             seed,
         )
-        for split in ("train", "val", "test")
+        for split in ("train", "val")
     }
     model = model.to(device)
     optimizer = torch.optim.AdamW(
         model.parameters(), lr=args.learning_rate, weight_decay=args.weight_decay
     )
-    loss_fn = nn.SmoothL1Loss(beta=0.005)
+    loss_fn = nn.SmoothL1Loss(beta=loss_beta)
     best_epoch = 0
     best_val_loss = evaluate_loss(model, loaders["val"], loss_fn, device)
     best_state = deepcopy(model.state_dict())
@@ -368,6 +371,8 @@ def train_once(
             stale_epochs = 0
         else:
             stale_epochs += 1
+        if report_progress:
+            print(f"Epoch {epoch:03d}/{args.epochs} | val loss {val_loss:.6f} | best epoch {best_epoch}", flush=True)
         if stale_epochs >= args.patience:
             break
 

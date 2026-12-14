@@ -261,6 +261,16 @@ def constant_velocity(obs_relative: np.ndarray, dt: float, pred_len: int) -> np.
     return future_t[:, None] * coefficients[0][None, :] + coefficients[1][None, :]
 
 
+def observation_inputs(observed: np.ndarray, dt: float, pred_len: int) -> tuple[np.ndarray, np.ndarray]:
+    relative = observed - observed[-1]
+    velocity = np.zeros_like(relative)
+    velocity[1:] = np.diff(relative, axis=0) / dt
+    if len(velocity) > 1:
+        velocity[0] = velocity[1]
+    features = np.concatenate((relative, velocity), axis=1)
+    return features, constant_velocity(relative, dt, pred_len)
+
+
 def sample_arrays(
     samples: list[WindowSample], sample_hz: float
 ) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
@@ -269,15 +279,10 @@ def sample_arrays(
     cv_predictions: list[np.ndarray] = []
     dt = 1.0 / sample_hz
     for sample in samples:
-        anchor = sample.obs[-1]
-        obs_relative = sample.obs - anchor
-        velocity = np.zeros_like(obs_relative)
-        velocity[1:] = np.diff(obs_relative, axis=0) / dt
-        if len(velocity) > 1:
-            velocity[0] = velocity[1]
-        features.append(np.concatenate((obs_relative, velocity), axis=1))
-        targets.append(sample.future - anchor)
-        cv_predictions.append(constant_velocity(obs_relative, dt, len(sample.future)))
+        inputs, cv_future = observation_inputs(sample.obs, dt, len(sample.future))
+        features.append(inputs)
+        targets.append(sample.future - sample.obs[-1])
+        cv_predictions.append(cv_future)
     return (
         np.asarray(features, dtype=np.float32),
         np.asarray(targets, dtype=np.float32),

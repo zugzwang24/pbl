@@ -1,0 +1,135 @@
+{
+  "source": "CARLA RGB camera, with CARLA map lane geometry and virtual camera calibration",
+  "time_basis": "10 Hz camera frames with zero-based case-local frame index",
+  "checkpoint_sha256": "fa8d617d0e2ce6b06fc79c711756aae7558279ad99c67692e1520b0a43e21263",
+  "yolo_sha256": "646f8bc3fe0a656803d95c294f7852321748cb29d13466a1af8862e2db384a1b",
+  "track_options": {
+    "persist": true,
+    "tracker": "botsort.yaml",
+    "classes": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "conf": 0.25,
+    "iou": 0.4,
+    "imgsz": 960,
+    "device": "0",
+    "quantize": 16,
+    "agnostic_nms": true,
+    "nms": true,
+    "verbose": false
+  },
+  "forward_limit_m": 30.0,
+  "observed_lane_rule": true,
+  "opposite_direction_filter": true,
+  "deduplicate_maneuvers": true,
+  "stable_motion_filter": true,
+  "two_stage_alerts": true,
+  "cases": [
+    {
+      "case": "cutin_25m",
+      "camera_frames": 90,
+      "vehicle_detections": 90,
+      "associated_target_track_id": 1,
+      "truth_crossings": [
+        {
+          "frame": 50,
+          "time_s": 5.0,
+          "distance_m": 25.000015
+        }
+      ],
+      "truth_retreat_frames": [],
+      "target_preview_frames": [
+        39
+      ],
+      "target_confirmation_frames": [
+        53
+      ],
+      "preview_events": 1,
+      "confirmation_events": 1,
+      "events": [
+        {
+          "track_id": 1,
+          "preview_start_frame": 39,
+          "source_side": "left",
+          "observed_crossing_frame": 50,
+          "confirmation_frame": 53,
+          "crossing_x_m": 23.8682947293787,
+          "crossing_lane_geometry": "measured",
+          "preview_end_frame_exclusive": 53,
+          "near_boundary_grace": 0,
+          "status": "confirmed"
+        }
+      ],
+      "frame_rows": 90,
+      "history_complete_frames": 71,
+      "eligible_frames": 16,
+      "alert_frames": 1,
+      "raw_alert_frames": 12,
+      "warning_episodes": 1
+    },
+    {
+      "case": "retreat_25m",
+      "camera_frames": 90,
+      "vehicle_detections": 89,
+      "associated_target_track_id": 1,
+      "truth_crossings": [],
+      "truth_retreat_frames": [
+        55
+      ],
+      "target_preview_frames": [
+        47
+      ],
+      "target_confirmation_frames": [],
+      "preview_events": 1,
+      "confirmation_events": 0,
+      "events": [
+        {
+          "track_id": 1,
+          "preview_start_frame": 47,
+          "source_side": "left",
+          "observed_crossing_frame": null,
+          "confirmation_frame": null,
+          "crossing_x_m": null,
+          "crossing_lane_geometry": null,
+          "preview_end_frame_exclusive": 73,
+          "near_boundary_grace": 0,
+          "status": "expired"
+        }
+      ],
+      "frame_rows": 90,
+      "history_complete_frames": 51,
+      "eligible_frames": 7,
+      "alert_frames": 1,
+      "raw_alert_frames": 6,
+      "warning_episodes": 1
+    },
+    {
+      "case": "cutin_35m",
+      "camera_frames": 90,
+      "vehicle_detections": 90,
+      "associated_target_track_id": 1,
+      "truth_crossings": [
+        {
+          "frame": 50,
+          "time_s": 5.0,
+          "distance_m": 35.00002
+        }
+      ],
+      "truth_retreat_frames": [],
+      "target_preview_frames": [],
+      "target_confirmation_frames": [],
+      "preview_events": 0,
+      "confirmation_events": 0,
+      "events": [],
+      "frame_rows": 90,
+      "history_complete_frames": 71,
+      "eligible_frames": 0,
+      "alert_frames": 0,
+      "raw_alert_frames": 0,
+      "warning_episodes": 0
+    }
+  ]
+}
